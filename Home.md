@@ -1,14 +1,29 @@
-# Entrega momento 2
+# ENTREGA MOMENTO II
 
-## INTEGRANTES
-Julian Pedroza Ospina
-Esteban Ordoñez Lasso 
+## integrantes
 
-## Plataforma de Redes Profesionales
-Ing. software
 
-Segundo semestre
 
-Ing. Requisitos
+Julián Pedroza Ospina - julian.pedroza@campusucc.edu.co
 
-Universidad Cooperativa de Colombia Campus Pasto
+
+David Esteban Ordoñez Lasso - david.ordonezla@campusucc.edu.co
+
+
+David Alejandro Salas Ibarra - david.salas@campusucc.edu.co
+
+
+Edwin Santiago Urbina Ruiz  - edwin.urbina@campusucc.edu.co
+
+
+
+# Redes Profesionales
+
+Ingenieria de Requisitos 
+
+
+Segundo Semestre 
+
+
+Universidad cooperativa de Colombia campus Pasto
+
