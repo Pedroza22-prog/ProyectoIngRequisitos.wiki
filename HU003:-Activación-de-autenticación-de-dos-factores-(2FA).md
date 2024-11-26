@@ -41,5 +41,3 @@ Como usuario registrado, quiero poder activar la autenticación de dos factores 
 
 
 9.	El usuario debe recibir una notificación por correo electrónico cuando se active o desactive el 2FA en su cuenta.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-234312](https://github.com/user-attachments/assets/dcfb8790-8ee3-42db-b670-977e481ec45c)
