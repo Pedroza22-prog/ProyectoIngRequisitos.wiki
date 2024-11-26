@@ -52,5 +52,4 @@ Como usuario de la plataforma, quiero tener acceso a análisis y estadísticas d
 
 
 12.	El sistema debe actualizar las estadísticas en tiempo real o con una frecuencia mínima diaria.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-004755](https://github.com/user-attachments/assets/9d206ced-5756-408a-b92f-151a88680b2c)
+
