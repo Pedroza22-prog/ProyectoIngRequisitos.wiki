@@ -53,5 +53,4 @@ Como usuario de la plataforma, quiero poder ver y gestionar mi lista de conexion
 
 
 12.	El sistema debe mostrar estadísticas básicas sobre el alcance e interacciones de cada publicación.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-235506](https://github.com/user-attachments/assets/6a1e61b6-193a-4454-8d36-a5ab624e6017)
+
