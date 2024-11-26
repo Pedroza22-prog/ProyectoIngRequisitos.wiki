@@ -43,5 +43,3 @@ Como usuario en búsqueda de oportunidades laborales, quiero poder buscar y apli
 
 
 12.	Debe haber una opción para compartir ofertas de empleo con conexiones de la plataforma.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-003015](https://github.com/user-attachments/assets/84b80784-f68d-4a4d-a4b3-1edf44571214)
