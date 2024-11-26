@@ -36,8 +36,7 @@ Como usuario nuevo, quiero poder registrarme en la plataforma utilizando mi dire
 
 
 8.	El sistema debe almacenar las contraseñas de forma segura utilizando técnicas de hashing y salting.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-222959](https://github.com/user-attachments/assets/6a1e823f-ffa7-4c84-b689-174ced13a643)
+
 
 
 
