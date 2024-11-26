@@ -45,5 +45,4 @@ Como usuario de la plataforma, quiero recibir recomendaciones personalizadas de 
 
 
 12.	El sistema debe enviar notificaciones periódicas con recomendaciones destacadas, si el usuario lo permite.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-004852](https://github.com/user-attachments/assets/1dbef7fe-ee41-42cd-b694-ff4601c8b7f1)
+
