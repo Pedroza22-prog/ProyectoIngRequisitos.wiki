@@ -44,5 +44,3 @@ Como usuario de la plataforma, quiero poder buscar y explorar perfiles de empres
 
 11.	El sistema debe mostrar estadísticas relevantes sobre la empresa, como tasa de crecimiento o satisfacción de los empleados, si están disponibles.
 
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-002829](https://github.com/user-attachments/assets/eda8d02a-2260-49c4-bca1-7071585dece2)
