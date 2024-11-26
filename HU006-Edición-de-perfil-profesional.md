@@ -50,5 +50,4 @@ Como usuario con un perfil existente, quiero poder editar y actualizar fácilmen
 
 
 11.	El sistema debe mantener un historial de cambios del perfil, permitiendo al usuario ver versiones anteriores si es necesario.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-234910](https://github.com/user-attachments/assets/a0c50017-c931-4464-a3d8-aede2df9a971)
+
