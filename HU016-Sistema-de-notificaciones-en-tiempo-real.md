@@ -46,5 +46,3 @@ Como usuario de la plataforma, quiero recibir notificaciones en tiempo real sobr
 
 12.	El sistema debe permitir programar períodos de "No molestar" durante los cuales no se enviarán notificaciones.
 
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-003457](https://github.com/user-attachments/assets/c9eabe04-aa5a-47a5-82f0-8a8cd5948b2e)
