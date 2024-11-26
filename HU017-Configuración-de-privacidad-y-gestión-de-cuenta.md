@@ -46,5 +46,4 @@ Como usuario de la plataforma, quiero poder gestionar mi configuración de priva
 
 
 12.	El sistema debe proporcionar un registro de actividad de la cuenta, mostrando inicios de sesión recientes y cambios en la configuración.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-003722](https://github.com/user-attachments/assets/eeec4c88-4898-4eb2-9da3-7bc536033b28)
+
