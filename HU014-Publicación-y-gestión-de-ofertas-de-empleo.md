@@ -42,6 +42,4 @@ Como reclutador o representante de una empresa, quiero poder publicar y gestiona
 
 
 12.	El sistema debe sugerir candidatos potenciales de la plataforma que coincidan con los requisitos de la oferta.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-003249](https://github.com/user-attachments/assets/e8399459-2edc-489a-9b15-d68ba96ccdcb)
 
