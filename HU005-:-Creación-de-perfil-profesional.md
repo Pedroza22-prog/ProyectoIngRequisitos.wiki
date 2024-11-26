@@ -37,5 +37,4 @@ Como usuario registrado, quiero poder crear mi perfil profesional completo para 
 
 
 10.	El sistema debe validar que los campos obligatorios estén completos antes de permitir la publicación del perfil.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-234712](https://github.com/user-attachments/assets/ac6af5f1-984d-4f89-8454-20f99efd14f6)
+
