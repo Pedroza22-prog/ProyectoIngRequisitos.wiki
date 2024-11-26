@@ -40,5 +40,3 @@ Como usuario de la plataforma, quiero poder enviar solicitudes de conexión a ot
 
 10.	El sistema debe proporcionar sugerencias de conexiones basadas en intereses comunes, industria o conexiones mutuas.
 
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-235146](https://github.com/user-attachments/assets/2b18b1a3-6062-437c-b7ad-22f18758bd69)
