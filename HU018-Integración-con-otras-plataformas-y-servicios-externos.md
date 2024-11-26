@@ -47,5 +47,4 @@ Como usuario de la plataforma, quiero poder integrar mi cuenta con otros servici
 
 12.	Debe haber una página de resumen que muestre todas las integraciones activas y su estado actual.
 
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-004525](https://github.com/user-attachments/assets/1b79fbcb-0a79-4fe4-9f48-aa952ae33676)
+
