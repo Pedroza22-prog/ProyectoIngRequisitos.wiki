@@ -43,5 +43,3 @@ Como usuario de la plataforma, quiero poder buscar y explorar perfiles de otros 
 
 11.	Los resultados de búsqueda deben cargarse de forma paginada para mejorar el rendimiento.
 
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-000738](https://github.com/user-attachments/assets/e989e844-613d-4a61-94bf-c7cbdb65bcd0)
