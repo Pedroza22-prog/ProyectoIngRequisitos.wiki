@@ -31,5 +31,5 @@ Como usuario de la plataforma, quiero poder publicar diferentes tipos de conteni
 
 
 8.	Antes de publicar, debe haber una opción para previsualizar cómo se verá el contenido.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-000453](https://github.com/user-attachments/assets/ede7c1dd-de6c-421a-bff5-cb3282dda226)
+
+
