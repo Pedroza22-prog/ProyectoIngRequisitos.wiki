@@ -37,6 +37,5 @@ Como usuario nuevo, quiero poder registrarme en la plataforma utilizando mis cue
 
 
 8.	El usuario debe ser informado sobre los permisos que se solicitan a su cuenta de red social.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-234039](https://github.com/user-attachments/assets/cd4cd569-a27e-4e03-a28c-1e99c846e29e)
+
 
