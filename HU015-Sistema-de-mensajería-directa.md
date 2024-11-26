@@ -44,5 +44,4 @@ Como usuario de la plataforma, quiero poder enviar y recibir mensajes directos a
 
 12.	Los usuarios deben poder ver si sus mensajes han sido leídos por el destinatario.
 
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-12-003356](https://github.com/user-attachments/assets/57a746fd-3f95-4c2b-b56e-02291362cb67)
+
