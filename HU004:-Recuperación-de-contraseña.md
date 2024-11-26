@@ -41,6 +41,4 @@ Como usuario registrado, quiero poder recuperar mi contraseña en caso de olvida
 
 
 9.	Si el usuario tiene habilitada la autenticación de dos factores, se debe requerir una verificación adicional antes de permitir el cambio de contraseña.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-234524](https://github.com/user-attachments/assets/fd34c89a-74cc-40a5-8636-b0e6e2094fa6)
 
