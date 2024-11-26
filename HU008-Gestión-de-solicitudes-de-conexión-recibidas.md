@@ -41,5 +41,3 @@ Como usuario de la plataforma, quiero poder ver y gestionar las solicitudes de c
 
 
 10.	El sistema debe proporcionar una forma de filtrar o buscar entre las solicitudes pendientes si el usuario tiene muchas.
-## Diagrama árbol de utilidades
-![Untitled diagram-2024-11-11-235307](https://github.com/user-attachments/assets/d2bfaff1-c6e7-4835-9a17-1034581a87ab)
